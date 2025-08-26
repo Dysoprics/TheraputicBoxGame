@@ -1,0 +1,72 @@
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-family: Arial;
+}
+
+
+
+body {
+    background-image: url("img/bg0.jpg"); 
+    background-repeat: no-repeat; 
+    background-position: center center; 
+    background-size: cover; 
+    background-attachment: fixed; 
+    background-color: #f0f0f0; 
+}
+
+.box {
+    display: none;
+    position: absolute;
+    background-color: rgba(59, 59, 255, 0.349);
+    border: 1px solid #48adff;
+    z-index: 999;
+}
+
+.options {
+    display: inline-block;
+}
+
+.options-message {
+    display: inline-block;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.466);
+    border-radius: 7px;
+    user-select: none;
+
+    margin: 6px;
+    padding: 6px;
+}
+
+.options-menu {
+    display: none;
+    background-color: rgba(0, 0, 0, 0.466);
+    border-radius: 7px;
+    user-select: none;
+
+    margin: 6px;
+    padding: 6px;
+}
+
+.options-menu-title {
+    color: white;
+
+    margin: 0;
+    margin-bottom: 6px;
+}
+
+.options-menu-select {
+    display: block;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.option-menu-img {
+    display: block;
+    border-radius: 4px;
+
+    margin-top: 4px;
+}
